@@ -1,0 +1,37 @@
+{
+  "schemaVersion": 1,
+  "origin": "existing",
+  "doi": "10.1145/3796519",
+  "title": "Model Context Protocol (MCP): Landscape, Security Threats, and Future Research Directions",
+  "authors": [
+    "Xinyi Hou",
+    "Yanjie Zhao",
+    "Shenao Wang",
+    "Haoyu Wang"
+  ],
+  "published": "2026-09-16",
+  "venue": "ACM Transactions on Software Engineering and Methodology",
+  "publisher": "Association for Computing Machinery (ACM)",
+  "type": "journal-article",
+  "topics": [
+    "ai-agents"
+  ],
+  "provenance": {
+    "registry": "Crossref",
+    "member": "320",
+    "metadata": "https://api.crossref.org/works/10.1145%2F3796519",
+    "resolver": "https://doi.org/10.1145/3796519"
+  },
+  "locations": [
+    "REFERENCIAS.md",
+    "resenhas/resenha_mcp_landscape_security_threats_future_research/resenha_mcp_landscape_security_threats_future_research.md"
+  ],
+  "protected": true,
+  "notices": [],
+  "relatedVersions": [],
+  "review": {
+    "status": "bibliographic-record",
+    "actions": [],
+    "limitation": "Registry metadata and title rules do not establish scientific quality, relevance in context, or absence of retractions."
+  }
+}

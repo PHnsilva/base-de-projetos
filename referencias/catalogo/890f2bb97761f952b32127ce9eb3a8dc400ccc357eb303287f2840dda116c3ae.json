@@ -1,0 +1,32 @@
+{
+  "schemaVersion": 1,
+  "origin": "existing",
+  "doi": "10.1145/361598.361623",
+  "title": "On the criteria to be used in decomposing systems into modules",
+  "authors": [
+    "D. L. Parnas"
+  ],
+  "published": "1972-12",
+  "venue": "Communications of the ACM",
+  "publisher": "Association for Computing Machinery (ACM)",
+  "type": "journal-article",
+  "topics": [],
+  "provenance": {
+    "registry": "Crossref",
+    "member": "320",
+    "metadata": "https://api.crossref.org/works/10.1145%2F361598.361623",
+    "resolver": "https://doi.org/10.1145/361598.361623"
+  },
+  "locations": [
+    "REFERENCIAS.md",
+    "resenhas/criteria-for-modularization/criteria_for_modularization.md"
+  ],
+  "protected": true,
+  "notices": [],
+  "relatedVersions": [],
+  "review": {
+    "status": "bibliographic-record",
+    "actions": [],
+    "limitation": "Registry metadata and title rules do not establish scientific quality, relevance in context, or absence of retractions."
+  }
+}
