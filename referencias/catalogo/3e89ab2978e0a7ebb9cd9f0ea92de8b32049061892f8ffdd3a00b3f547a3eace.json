@@ -1,0 +1,40 @@
+{
+  "schemaVersion": 1,
+  "origin": "discovery",
+  "doi": "10.47001/irjiet/2025.905013",
+  "title": "Survey of Predict DevOps Readiness based on Machine Learning",
+  "authors": [
+    "Zahraa Nuri Hasan",
+    "Ibrahim Ahmed Saleh"
+  ],
+  "published": "2025",
+  "venue": "International Research Journal of Innovations in Engineering and Technology",
+  "publisher": "International Research Journal of Innovations in Engineering and Technology",
+  "type": "journal-article",
+  "topics": [
+    "artificial-intelligence",
+    "devops"
+  ],
+  "provenance": {
+    "registry": "Crossref",
+    "member": "26534",
+    "metadata": "https://api.crossref.org/works/10.47001%2Firjiet%2F2025.905013",
+    "resolver": "https://doi.org/10.47001/irjiet/2025.905013"
+  },
+  "locations": [],
+  "protected": false,
+  "notices": [],
+  "relatedVersions": [],
+  "review": {
+    "status": "needs-human-reading",
+    "actions": [],
+    "limitation": "Registry metadata and title rules do not establish scientific quality, relevance in context, or absence of retractions."
+  },
+  "selection": {
+    "matchedTerms": [
+      "survey"
+    ],
+    "rule": "title-topic-and-evidence-term-v1"
+  },
+  "selectedOn": "2026-11-29"
+}
