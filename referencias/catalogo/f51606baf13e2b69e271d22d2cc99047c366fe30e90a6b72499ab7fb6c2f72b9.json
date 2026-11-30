@@ -1,0 +1,39 @@
+{
+  "schemaVersion": 1,
+  "origin": "discovery",
+  "doi": "10.20547/aibd.231104",
+  "title": "Requirements Engineering followed in Pakistan-A Survey",
+  "authors": [
+    "Kanwal Jabeen",
+    "Zeeshan Islam"
+  ],
+  "published": "2023-06",
+  "venue": "Societal Transformation: AI and Big Data Journal",
+  "publisher": "Iqra University",
+  "type": "journal-article",
+  "topics": [
+    "requirements"
+  ],
+  "provenance": {
+    "registry": "Crossref",
+    "member": "8630",
+    "metadata": "https://api.crossref.org/works/10.20547%2Faibd.231104",
+    "resolver": "https://doi.org/10.20547/aibd.231104"
+  },
+  "locations": [],
+  "protected": false,
+  "notices": [],
+  "relatedVersions": [],
+  "review": {
+    "status": "needs-human-reading",
+    "actions": [],
+    "limitation": "Registry metadata and title rules do not establish scientific quality, relevance in context, or absence of retractions."
+  },
+  "selection": {
+    "matchedTerms": [
+      "survey"
+    ],
+    "rule": "title-topic-and-evidence-term-v1"
+  },
+  "selectedOn": "2026-11-30"
+}
