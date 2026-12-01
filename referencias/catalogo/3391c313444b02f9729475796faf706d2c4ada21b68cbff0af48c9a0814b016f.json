@@ -1,0 +1,50 @@
+{
+  "schemaVersion": 1,
+  "origin": "discovery",
+  "doi": "10.1145/3787585",
+  "title": "A Systematic Survey on Large Language Models for Algorithm Design",
+  "authors": [
+    "Fei Liu",
+    "Yiming Yao",
+    "Ping Guo",
+    "Zhiyuan Yang",
+    "Xi Lin",
+    "Zhe Zhao",
+    "Xialiang Tong",
+    "Kun Mao",
+    "Zhichao Lu",
+    "Zhenkun Wang",
+    "Mingxuan Yuan",
+    "Qingfu Zhang"
+  ],
+  "published": "2026-02-10",
+  "venue": "ACM Computing Surveys",
+  "publisher": "Association for Computing Machinery (ACM)",
+  "type": "journal-article",
+  "topics": [
+    "algorithms",
+    "artificial-intelligence"
+  ],
+  "provenance": {
+    "registry": "Crossref",
+    "member": "320",
+    "metadata": "https://api.crossref.org/works/10.1145%2F3787585",
+    "resolver": "https://doi.org/10.1145/3787585"
+  },
+  "locations": [],
+  "protected": false,
+  "notices": [],
+  "relatedVersions": [],
+  "review": {
+    "status": "needs-human-reading",
+    "actions": [],
+    "limitation": "Registry metadata and title rules do not establish scientific quality, relevance in context, or absence of retractions."
+  },
+  "selection": {
+    "matchedTerms": [
+      "survey"
+    ],
+    "rule": "title-topic-and-evidence-term-v1"
+  },
+  "selectedOn": "2026-12-01"
+}
