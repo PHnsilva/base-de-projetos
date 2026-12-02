@@ -1,0 +1,52 @@
+{
+  "schemaVersion": 1,
+  "kind": "daily-validation",
+  "day": "2026-12-02",
+  "baseSha": "6d6640f302a226c1a277a282266309d62009914f",
+  "run": "https://github.com/PHnsilva/base-de-projetos/actions/runs/46813319949",
+  "checks": [
+    {
+      "command": "node --test exemplos/reservas-de-recursos/codigo/regras.test.mjs tools/github-project/configurar.test.mjs tools/knowledge/core.test.mjs tools/knowledge/github.test.mjs tools/knowledge/http.test.mjs tools/knowledge/source.test.mjs",
+      "status": "passed",
+      "output": "✔ CT-01 aceita faixa futura válida (0.985776ms)\n✔ CT-02 rejeita faixas passadas, invertidas, vazias e inválidas (0.173979ms)\n✔ CT-03 confirma faixa livre e registra trilha sem mutar o pedido (1.734099ms)\n✔ CT-03 exige motivo para recusa e registra o motivo válido (0.197263ms)\n✔ CT-05 exige papel e vínculo (0.217013ms)\n✔ CT-06 permite intervalos adjacentes e equipamentos distintos (0.180688ms)\n✔ RF-03 detecta uma confirmação sobreposta já observada (0.16824ms)\n✔ CT-09 preserva a decisão anterior (0.169442ms)\n✔ o plano tem 4 sprints, 12 issues e 16 bloqueios ordenados (1.335757ms)\n✔ a configuração preenche dados nativos e é idempotente (3.529379ms)\n✔ uma conta diferente é recusada antes de qualquer escrita (0.160709ms)\n✔ o cartão recebe Status inicial e preserva andamento já informado (0.823776ms)\n✔ falha parcial pode ser retomada sem duplicar cartões ou bloqueios (0.724268ms)\n✔ Status ausente é detectado antes de criar campos ou marcos (0.179237ms)\n✔ normalizes DOI prefixes, case and percent encoding; rejects unsafe IDs (1.49943ms)\n✔ extracts and deduplicates DOI links in legacy Markdown (0.950574ms)\n✔ rejects absent provenance, authors, venue, publisher, source or member (0.52475ms)\n✔ validates partial dates and calendar boundaries without replacing publication with index date (0.234519ms)\n✔ classifies by explicit title evidence and accepts independent publishers (1.315666ms)\n✔ excludes notices and unsupported content types from discovery (0.308709ms)\n✔ editorial notices point from notice DOI to original DOI and preserve source (0.225556ms)\n✔ protects authored reviews and classics while surfacing retraction evidence (0.449138ms)\n✔ preserves human review status and does not infer obsolete from age (0.236452ms)\n✔ a missing later notice deposit cannot erase a recorded retraction (0.347096ms)\n✔ captures DOI version relationships for human comparison (0.340386ms)\n✔ uses a stable per-DOI filename and rejects wrong paths (0.857585ms)\n✔ detects normalized and near-identical titles across different DOIs (0.149723ms)\n✔ uses Brasília date across UTC midnight (15.425724ms)\n✔ weekly and global quotas include pending records (0.371783ms)\n✔ indexes a legacy reference without changing authored Markdown (2.275184ms)\n✔ stable metadata yields no commit; citation count and indexed timestamp do not churn (0.700442ms)\n✔ updates corrected metadata, classification and editorial notices (0.543118ms)\n✔ pending DOI, path and entire changed legacy document block conflicting maintenance (1.147376ms)\n✔ does not remove a reference on 404, malformed metadata, or unavailable notice source (0.440034ms)\n✔ source outage returns warnings and no artificial report changes (0.203913ms)\n✔ adds at most one new candidate with selection evidence and pending human reading (0.363341ms)\n✔ discovery rejects title duplicates, pending titles and retracted candidates (0.661203ms)\n✔ exclusion and per-topic capacity suppress rediscovery (2.794666ms)\n✔ deadline preserves previously validated work and stops new lookups (0.481286ms)\n✔ publication creates one independent branch and one marked PR with maintainer identity (2.49412ms)\n✔ repeat and contingency skip a daily PR even after it is closed (0.496078ms)\n✔ empty plan or identical tree produces neither commit nor PR (0.332825ms)\n✔ midnight crossing stops publication without creating a second day identity (0.40352ms)\n✔ moving base or pending heads stops publication before any write (0.340397ms)\n✔ unsafe paths and excessive plan size are rejected (0.634654ms)\n✔ interrupted PR creation preserves branch and is not blindly retried (0.597128ms)\n✔ token must belong to the configured human account; private repos fail closed (0.449689ms)\n✔ pending inventory reads data blobs only and rejects truncated files (0.760502ms)\n✔ recovery verifies commit identity, single-parent diff and pending conflicts (0.784107ms)\n✔ PR rationale links evidence, changed fields and limits without claiming scientific conclusions (0.177424ms)\n✔ workflow uses public standard runner, pinned actions, no secrets on PR CI and hard deadlines (0.3098ms)\n✔ daily evidence publishes without bibliographic changes and rejects a different date or base (1.486431ms)\n✔ failed checks are recorded honestly and daily paths cannot overwrite other files (0.489458ms)\n✔ GitHub credentials never reach Crossref and redirects are disabled (31.660711ms)\n✔ bounded retries recover from 429 and honor Retry-After (1.592919ms)\n✔ long rate-limit reset fails safely instead of retrying too early (0.363931ms)\n✔ does not retry unauthorized requests or ambiguous POST failures (0.520745ms)\n✔ stops after three unavailable-source attempts (0.331773ms)\n✔ Crossref request pacing respects dynamic rate headers and remains sequential (0.616698ms)\n✔ search deadline preserves a separate publication reserve (0.543098ms)\n✔ paginated inventory includes all pages and rejects non-arrays (0.383701ms)\n✔ rejects truncated inventories, excessive response bodies and malformed JSON (29.74375ms)\n✔ notices use the reverse update filter and retain only the target original (1.331761ms)\n✔ refuses truncated editorial notices and lookup responses with a different DOI (0.680082ms)\n✔ validates source response shape and treats absent DOI as absent metadata (1.074438ms)\nℹ tests 65\nℹ suites 0\nℹ pass 65\nℹ fail 0\nℹ cancelled 0\nℹ skipped 0\nℹ todo 0\nℹ duration_ms 226.083105"
+    },
+    {
+      "command": "node tools/documentacao/validar.mjs",
+      "status": "passed",
+      "output": "Links locais válidos."
+    },
+    {
+      "command": "node tools/knowledge/validate.mjs",
+      "status": "passed",
+      "output": "3 catalog records valid."
+    },
+    {
+      "command": "git diff --check",
+      "status": "passed",
+      "output": ""
+    }
+  ],
+  "pendingPRs": [
+    {
+      "number": 25,
+      "sha": "98434009033fc284594a0898563897ae11b4d6f9",
+      "url": "https://github.com/PHnsilva/base-de-projetos/pull/25"
+    },
+    {
+      "number": 24,
+      "sha": "2bb9eff1c573188d259d08b420dea38be9fd2efb",
+      "url": "https://github.com/PHnsilva/base-de-projetos/pull/24"
+    },
+    {
+      "number": 23,
+      "sha": "0c33e021ef8d59f32480e7ef47765ce8cbd40819",
+      "url": "https://github.com/PHnsilva/base-de-projetos/pull/23"
+    },
+    {
+      "number": 22,
+      "sha": "b4cc9160b39b91b02142358e98de207d51b731e9",
+      "url": "https://github.com/PHnsilva/base-de-projetos/pull/22"
+    }
+  ],
+  "nextAction": "Revisar os PRs pendentes e consolidar as alterações aprovadas."
+}
