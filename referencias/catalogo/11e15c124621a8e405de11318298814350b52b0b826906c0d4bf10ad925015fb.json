@@ -1,0 +1,40 @@
+{
+  "schemaVersion": 1,
+  "origin": "discovery",
+  "doi": "10.1109/itc-egypt70422.2026.11765496",
+  "title": "Crowdsourcing Usage in Software Engineering – A Survey",
+  "authors": [
+    "Nahla F. AbdelFattah",
+    "Akram I. Salah",
+    "Soha H. Makady"
+  ],
+  "published": "2026-07",
+  "venue": "2026 International Telecommunications Conference (ITC-Egypt)",
+  "publisher": "IEEE",
+  "type": "proceedings-article",
+  "topics": [
+    "software-engineering"
+  ],
+  "provenance": {
+    "registry": "Crossref",
+    "member": "263",
+    "metadata": "https://api.crossref.org/works/10.1109%2Fitc-egypt70422.2026.11765496",
+    "resolver": "https://doi.org/10.1109/itc-egypt70422.2026.11765496"
+  },
+  "locations": [],
+  "protected": false,
+  "notices": [],
+  "relatedVersions": [],
+  "review": {
+    "status": "needs-human-reading",
+    "actions": [],
+    "limitation": "Registry metadata and title rules do not establish scientific quality, relevance in context, or absence of retractions."
+  },
+  "selection": {
+    "matchedTerms": [
+      "survey"
+    ],
+    "rule": "title-topic-and-evidence-term-v1"
+  },
+  "selectedOn": "2026-12-03"
+}
