@@ -4,11 +4,14 @@ Use o escopo aprovado e as instruções do projeto de destino como ponto de part
 
 | Objetivo | Ponto de entrada |
 | --- | --- |
-| Planejar | [Guia de início](docs/iniciar-projeto.md) e [modelos](templates/projeto/README.md) |
-| Comparar abordagens | [Arquitetura](arquitetura/README.md) e [diagramas](diagramas/README.md) |
-| Ligar requisitos, issues e testes | [Exemplo de reservas](exemplos/reservas-de-recursos/README.md) e [guia do Project](docs/github-project.md) |
-| Fundamentar uma decisão | [Referências](referencias/README.md) e fontes originais |
-| Executar ou verificar | [Ferramentas](tools/README.md) e [contribuição](CONTRIBUTING.md) |
+| Organizar pastas | [Estruturas por contexto](modelos/estruturas/README.md) e [organização documental](modelos/estruturas/documentacao/README.md) |
+| Planejar | [Guia de início](biblioteca/guias/iniciar-projeto.md) e [modelos](modelos/documentacao/projeto/README.md) |
+| Comparar abordagens | [Arquitetura](biblioteca/arquitetura/README.md) e [diagramas](biblioteca/diagramas/README.md) |
+| Ligar requisitos, issues e testes | [Exemplo de reservas](modelos/exemplos/reservas-de-recursos/README.md) e [guia do Project](biblioteca/guias/github-project.md) |
+| Fundamentar uma decisão | [Referências](biblioteca/referencias/README.md) e fontes originais |
+| Verificar exemplos | [Contribuição](CONTRIBUTING.md); ferramenta de diagramas em [PHnsilva/nodiagranm](https://github.com/PHnsilva/nodiagranm) |
+
+Mantenha no máximo quatro pastas na raiz deste acervo, incluindo `.github/`: `biblioteca/`, `modelos/` e `.github/`. A Base não mantém ferramentas executáveis em `tools/`; elas têm repositórios próprios. Consulte os índices antes de criar conteúdo. Esse arranjo organiza a Base; a estrutura de cada projeto de destino deve ser escolhida pelo seu contexto.
 
 1. Identifique problema, atores, fronteiras, fase atual, restrições e decisões pendentes.
 2. Escolha artefatos conforme público, risco e custo de manutenção. Use o README para apresentar e navegar. Registre objetivos, escopo e fronteiras no documento de visão quando precisarem de acordo próprio.
