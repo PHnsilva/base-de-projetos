@@ -1,0 +1,44 @@
+name: Acervo checks
+on: [pull_request, workflow_dispatch]
+permissions:
+  contents: read
+jobs:
+  exemplos:
+    if: github.event.repository.visibility == 'public'
+    runs-on: ubuntu-24.04
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@249970729cb0ef3589644e2896645e5dc5ba9c38
+        with:
+          node-version: '24'
+          package-manager-cache: false
+      - run: node --test modelos/exemplos/reservas-de-recursos/codigo/regras.test.mjs
+      - name: Verificar links locais da documentação
+        run: |
+          node --input-type=module <<'NODE'
+          import { execFileSync } from 'node:child_process';
+          import { existsSync, readFileSync } from 'node:fs';
+          import { dirname, isAbsolute, relative, resolve } from 'node:path';
+          const root = resolve('.');
+          const files = execFileSync('git', ['ls-files', '-z'], { encoding: 'utf8' }).split('\0').filter(f => /\.md$/i.test(f));
+          const links = /!?\[[^\]\r\n]*\]\(\s*(?:<([^>\r\n]+)>|([^\s)]+))[^)\r\n]*\)/g;
+          let errors = 0;
+          for (const file of files) {
+            const markdown = readFileSync(file, 'utf8').replace(/^ {0,3}(\x60{3,}|~{3,}).*[\r\n]+[\s\S]*?^ {0,3}\1\s*$/gm, '');
+            for (const [, angle, plain] of markdown.matchAll(links)) {
+              const link = angle ?? plain;
+              if (/^(?:[a-z][a-z0-9+.-]*:|\/\/|#)/i.test(link)) continue;
+              const target = resolve(dirname(resolve(file)), decodeURI(link.split(/[?#]/, 1)[0]));
+              const destination = relative(root, target);
+              if (!destination.split(/[\\/]/).includes('..') && !isAbsolute(destination) && existsSync(target)) continue;
+              console.error(file + ' → ' + link);
+              errors++;
+            }
+          }
+          if (errors) process.exitCode = 1;
+          else console.log('Links locais válidos.');
+          NODE
+      - run: git diff --check

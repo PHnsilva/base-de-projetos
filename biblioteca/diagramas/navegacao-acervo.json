@@ -1,0 +1,29 @@
+{
+  "version": 1,
+  "diagram": "activity",
+  "title": "Navegação no Triangulum",
+  "summary": "Consulta em biblioteca/, adaptação em modelos/ e contribuição por issue, branch e PR. O CI verifica a entrega sem gerar PRs diários.",
+  "nodes": [
+    { "id": "inicio", "type": "initial" },
+    { "id": "ler", "type": "action", "name": "Ler README e identificar o objetivo" },
+    { "id": "objetivo", "type": "decision", "name": "O que fazer?" },
+    { "id": "consultar", "type": "action", "name": "Consultar guias, referências e resenhas em biblioteca/" },
+    { "id": "adaptar", "type": "action", "name": "Escolher modelos/ e adaptar ao escopo do projeto de destino" },
+    { "id": "contribuir", "type": "action", "name": "Definir entrega na issue e implementar em branch própria" },
+    { "id": "validar", "type": "action", "name": "Testar a mudança e submeter PR; CI em .github/" },
+    { "id": "reunir", "type": "merge" },
+    { "id": "fim", "type": "final" }
+  ],
+  "flows": [
+    { "from": "inicio", "to": "ler" },
+    { "from": "ler", "to": "objetivo" },
+    { "from": "objetivo", "to": "consultar", "guard": "consultar" },
+    { "from": "objetivo", "to": "adaptar", "guard": "adaptar" },
+    { "from": "objetivo", "to": "contribuir", "guard": "contribuir" },
+    { "from": "consultar", "to": "reunir" },
+    { "from": "adaptar", "to": "reunir" },
+    { "from": "contribuir", "to": "validar" },
+    { "from": "validar", "to": "reunir" },
+    { "from": "reunir", "to": "fim" }
+  ]
+}
