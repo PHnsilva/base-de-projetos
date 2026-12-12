@@ -1,0 +1,172 @@
+{
+  "version": 1,
+  "diagram": "activity",
+  "title": "Triangulum: rodadas de organização",
+  "summary": "Proposta sem datas. Módulos são permanentes; T01 a T10 ordenam entregas para revisão manual. Segurança e qualidade são transversais desde os requisitos.",
+  "nodes": [
+    {
+      "id": "inicio",
+      "type": "initial"
+    },
+    {
+      "id": "t01",
+      "type": "action",
+      "name": "T01: mapa e navegação"
+    },
+    {
+      "id": "abrir",
+      "type": "fork"
+    },
+    {
+      "id": "t04",
+      "type": "action",
+      "name": "T04: projeto, repositórios e ferramentas"
+    },
+    {
+      "id": "t02",
+      "type": "action",
+      "name": "T02: regras, requisitos e RAS"
+    },
+    {
+      "id": "t03",
+      "type": "action",
+      "name": "T03: arquiteturas e tecnologias"
+    },
+    {
+      "id": "clientes",
+      "type": "fork"
+    },
+    {
+      "id": "t05",
+      "type": "action",
+      "name": "T05: frontend e experiência"
+    },
+    {
+      "id": "t06",
+      "type": "action",
+      "name": "T06: backend, contratos e dados"
+    },
+    {
+      "id": "unir",
+      "type": "join"
+    },
+    {
+      "id": "t07",
+      "type": "action",
+      "name": "T07: segurança e qualidade"
+    },
+    {
+      "id": "aguardar",
+      "type": "join"
+    },
+    {
+      "id": "operar",
+      "type": "fork"
+    },
+    {
+      "id": "t08",
+      "type": "action",
+      "name": "T08: entrega e operação"
+    },
+    {
+      "id": "t09",
+      "type": "action",
+      "name": "T09: IA e automação opcional"
+    },
+    {
+      "id": "consolidar",
+      "type": "join"
+    },
+    {
+      "id": "t10",
+      "type": "action",
+      "name": "T10: generalidade e curadoria"
+    },
+    {
+      "id": "fim",
+      "type": "final"
+    }
+  ],
+  "flows": [
+    {
+      "from": "inicio",
+      "to": "t01"
+    },
+    {
+      "from": "t01",
+      "to": "abrir"
+    },
+    {
+      "from": "abrir",
+      "to": "t04"
+    },
+    {
+      "from": "abrir",
+      "to": "t02"
+    },
+    {
+      "from": "t02",
+      "to": "t03"
+    },
+    {
+      "from": "t03",
+      "to": "clientes"
+    },
+    {
+      "from": "clientes",
+      "to": "t05"
+    },
+    {
+      "from": "clientes",
+      "to": "t06"
+    },
+    {
+      "from": "t05",
+      "to": "unir"
+    },
+    {
+      "from": "t06",
+      "to": "unir"
+    },
+    {
+      "from": "unir",
+      "to": "t07"
+    },
+    {
+      "from": "t07",
+      "to": "operar"
+    },
+    {
+      "from": "t04",
+      "to": "aguardar"
+    },
+    {
+      "from": "operar",
+      "to": "aguardar"
+    },
+    {
+      "from": "operar",
+      "to": "t08"
+    },
+    {
+      "from": "aguardar",
+      "to": "t09"
+    },
+    {
+      "from": "t08",
+      "to": "consolidar"
+    },
+    {
+      "from": "t09",
+      "to": "consolidar"
+    },
+    {
+      "from": "consolidar",
+      "to": "t10"
+    },
+    {
+      "from": "t10",
+      "to": "fim"
+    }
+  ]
+}

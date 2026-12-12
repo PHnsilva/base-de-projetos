@@ -2,6 +2,8 @@
 
 | Preciso de | Leia |
 | --- | --- |
+| Revisar a organização do próprio Triangulum | [Plano de módulos e sprints](plano-modulos-sprints.md) · [PDF](plano-modulos-sprints.pdf) |
+| Conferir ferramentas e o que falta para adotá-las | [Catálogo inicial](catalogo-ferramentas.md) |
 | Conduzir descoberta, requisitos, RAS e entrega | [Iniciar um projeto](iniciar-projeto.md) |
 | Organizar pastas de um novo projeto | [Catálogo de estruturas](../../modelos/estruturas/README.md) |
 | Escolher onde manter documentos | [Opções de documentação](../../modelos/estruturas/documentacao/README.md) |
