@@ -6,8 +6,12 @@ Triangulum é um acervo brasileiro de engenharia de software para transformar um
 
 ## Comece por aqui
 
+A organização do próprio acervo está no [plano de 15 módulos e 10 sprints sem datas](biblioteca/guias/plano-modulos-sprints.md). Comece pela revisão do mapa e da navegação (T01), seguida de regras, requisitos e RAS (T02). O plano identifica conteúdo existente, lacunas e critérios para Pedro revisar antes da execução.
+
 | Quero | Percurso |
 | --- | --- |
+| Planejar a evolução do Triangulum | [Módulos e sprints](biblioteca/guias/plano-modulos-sprints.md) · [PDF](biblioteca/guias/plano-modulos-sprints.pdf) |
+| Encontrar ferramentas e avaliar sua adoção | [Catálogo inicial e limites](biblioteca/guias/catalogo-ferramentas.md) |
 | Escolher como organizar código e documentação | [Estruturas por contexto](modelos/estruturas/README.md) |
 | Iniciar ou revisar um projeto | [Guia de início](biblioteca/guias/iniciar-projeto.md) → [modelos](modelos/documentacao/projeto/README.md) |
 | Fazer uma escolha de arquitetura | [Guia de decisões por cenário](biblioteca/arquitetura/README.md) → [ADR](modelos/documentacao/projeto/adr.md) |
